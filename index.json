@@ -54,5 +54,19 @@
     "tags": [
       "functions"
     ]
+  },
+  {
+    "name": "gemini-provider",
+    "title": "Gemini / Antigravity (Google AI Pro) Provider",
+    "description": "Provider for Google AI Pro / Ultra subscriptions via Google's Antigravity CLI (ACP) with Google sign-in, live model discovery, streaming, thinking, and execJs MCP bridge",
+    "version": "0.2.1",
+    "author": "endenwer",
+    "repository": "https://github.com/AgentWFY/agentwfy-gemini-provider",
+    "license": "MIT",
+    "download_url": "https://github.com/AgentWFY/agentwfy-gemini-provider/releases/download/v0.2.1/gemini-provider.plugins.awfy",
+    "github_user": "endenwer",
+    "tags": [
+      "providers"
+    ]
   }
 ]
